@@ -1,0 +1,7 @@
+anthropic
+requests
+python-dotenv
+schedule
+loguru
+py-clob-client
+python-telegram-bot==20.7
